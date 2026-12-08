@@ -1,0 +1,94 @@
+Transaction_ID,Order_Date,Customer_Name,Product_Category,Product,Quantity,Unit_Price,Sales,Payment_Method,Region
+TX1001,2025-01-01,Ada Okafor,Clothing,Headphones,4,44594.23,9253.92,Cash,Lagos
+TX1002,2025-01-02,David James,Home,Phone Charger,1,44725.61,27021.58,Transfer,Enugu
+TX1003,2025-01-03,Chika Obi,Home,Shirt,2,26183.49,8953.91,Transfer,Kano
+TX1004,,Mariam Yusuf,Clothing,Notebook,11,16138.49,89080.43,Cash,Abuja
+TX1005,2025-01-05,Mariam Yusuf,Home,Shirt,5,38714.62,102426.46,Transfer,Enugu
+TX1006,2025-01-06,Zainab Musa,clothing,Shirt,6,33252.23,59650.94,Cash,Enugu
+TX1007,2025-01-07,Ada Okafor,clothing,Phone Charger,6,18996.06,48380.67,Transfer,Lagos
+TX1008,2025-01-08,David James,clothing,Shirt,9,5176.1,76174.41,Cash,Lagos
+TX1009,2025-01-09,Tunde Bello, CLOTHING ,Rice,1,37466.09,,Card,Kano
+TX1010,2025-01-10,Ada Okafor, CLOTHING ,Rice,1,13491.8,127818.61,Card,Enugu
+TX1011,11/01/2025,Chika Obi,Home,Notebook,4,46872.25,7477.78,Transfer,Lagos
+TX1012,"January 12, 2025",Zainab Musa,Electronics,Blender,6,12428.04,28043.26,Card,Kano
+TX1013,2025.01.13,David James,Home,Blender,8,6576.52,36274.99,Transfer,Lagos
+TX1014,31/02/2025,David James,Electronics,Shirt,6,41640.08,38158.75,Transfer,Kano
+TX1015,2025-01-15,David James,Home,Headphones,5,8087.57,86113.67,Cash,Kano
+TX1016,2025-01-16,David James,Home,Phone Charger,11,9373.78,63023.1,Transfer,Lagos
+TX1017,2025-01-17,Chika Obi,Home,Shirt,2,30169.45,8338.86,Transfer,Kano
+TX1018,,Ada Okafor,Groceries,Phone Charger,7,43790.82,56668.51,Card,Enugu
+TX1019,2025-01-19,Zainab Musa,Clothing,Shirt,6,10223.52,79039.19,Transfer,Enugu
+TX1020,2025-01-20,Mariam Yusuf,Groceries,Headphones,6,15861.02,16149.11,Transfer,Lagos
+TX1021,2025-01-21,Chika Obi,Clothing,Shirt,-2,38981.54,125185.32,Transfer,Lagos
+TX1022,2025-01-22,Mariam Yusuf,Home,Headphones,0,48605.41,8742.32,Transfer,Lagos
+TX1023,2025-01-23,Tunde Bello,Groceries,Shirt,500,25286.69,138801.44,Card,Abuja
+TX1024,2025-01-24,Zainab Musa,Clothing,Notebook,4,7622.93,15767.86,Cash,Lagos
+TX1025,2025-01-25,David James,Groceries,Shirt,6,1189.85,126692.67,Transfer,Enugu
+TX1026,2025-01-26,Chika Obi,Groceries,Rice,6,11867.97,135495.32,Card,Enugu
+TX1027,2025-01-27,Mariam Yusuf,Electronics,Notebook,10,7025.2,,Card,Enugu
+TX1028,2025-01-28,David James,Electronics,Headphones,5,34044.1,120501.86,Cash,Lagos
+TX1029,2025-01-29,Chika Obi,Electronics,Rice,4,6530.71,117142.15,Cash,Lagos
+TX1030,2025-01-30,Mariam Yusuf,Electronics,Notebook,1,25563.33,96730.01,Cash,Enugu
+TX1031,2025-01-31,Mariam Yusuf,Clothing,Rice,5,34865.99,117070.46,cash,Abuja
+TX1032,2025-02-01,Tunde Bello,Groceries,Notebook,10,29265.27,21048.28, CARD ,Kano
+TX1033,2025-02-02,Ada Okafor,Groceries,Notebook,1,10388.89,80874.14,Mobile money,Enugu
+TX1034,2025-02-03,Chika Obi,Clothing,Shirt,10,40304.16,77619.21,Transfer,Lagos
+TX1035,2025-02-04,Zainab Musa,Home,Notebook,6,35912.65,128778.25,Card,Lagos
+TX1036,2025-02-05,Ada Okafor,Groceries,Rice,2,37079.71,69957.11,Card,Lagos
+TX1037,2025-02-06,Zainab Musa,Electronics,Phone Charger,4,6987.36,58378.33,Transfer,Lagos
+TX1038,2025-02-07,David James,Home,Phone Charger,7,6625.81,96294.93,Card,Lagos
+TX1039,2025-02-08,Tunde Bello,Groceries,Shirt,4,46414.35,40703.03,Cash,Enugu
+TX1040,,Chika Obi,Groceries,Headphones,2,20180.12,21825.49,Transfer,Kano
+TX1041,2025-02-10,Ada Okafor,Groceries,Phone Charger,8,five thousand,72203.71,Cash,Enugu
+TX1042,2025-02-11,David James,Groceries,Shirt,8,N/A,63116.52,Card,Enugu
+TX1043,2025-02-12,David James,Electronics,Notebook,2,"₦12,000",35652.92,Transfer,Enugu
+TX1044,2025-02-13,Mariam Yusuf,Groceries,Rice,three,47803.35,55759.26,Transfer,Lagos
+TX1045,2025-02-14,Ada Okafor,Home,Notebook,unknown,14679.09,55592.48,Card,Abuja
+TX1046,2025-02-15,Zainab Musa,Clothing,Rice,7 units,46278.02,49796.84,Transfer,Enugu
+TX1047,2025-02-16,Mariam Yusuf,Groceries,Notebook,9,1730.54,57540.15,Card,Lagos
+TX1048,2025-02-17,Zainab Musa,Electronics,Blender,8,27982.3,103175.76,Card,Lagos
+TX1049,2025-02-18,David James,Clothing,Blender,11,31881.77,45234.59,Cash,Kano
+TX1050,2025-02-19,David James,Clothing,Rice,9,5741.92,142379.83,Card,Enugu
+TX1051,2025-02-20,David James,Home,Shirt,4,7446.81,137535.85,Card,Enugu
+TX1052,2025-02-21,Tunde Bello,Electronics,Headphones,2,21246.16,,Transfer,Enugu
+TX1053,2025-02-22,Mariam Yusuf,Clothing,Phone Charger,7,48328.48,49925.82,Cash,Lagos
+TX1054,2025-02-23,Mariam Yusuf,Clothing,Notebook,11,30004.11,80779.78,Transfer,Enugu
+TX1055,2025-02-24,Mariam Yusuf,Home,Shirt,11,46684.65,127435.51,Transfer,Enugu
+TX1056,2025-02-25,Ada Okafor,Home,Notebook,3,40315.87,-500,Transfer,Kano
+TX1057,2025-02-26,Chika Obi,Electronics,Blender,3,23635.39,0,Card,Enugu
+TX1058,2025-02-27,Ada Okafor,Electronics,Shirt,1,39345.79,pending,Cash,Enugu
+TX1059,2025-02-28,David James,Home,Rice,2,1382.92,95304.73,Cash,Abuja
+TX1060,2025-03-01,David James,Electronics,Blender,7,5902.63,43935.19,Transfer,Lagos
+TX1061,2025-03-02,Zainab Musa,Home,Phone Charger,7,41556.72,110499.08,Transfer,Abuja
+TX1062,2025-03-03,David James,Clothing,Blender,5,39942.45,31158.28,Card,Lagos
+TX1063,2025-03-04,Mariam Yusuf,Home,Phone Charger,4,12015.72,104524.92,Cash,Lagos
+TX1064,2025-03-05,Zainab Musa,Clothing,Blender,10,26773.09,129247.14,Cash,Lagos
+TX1065,2025-03-06,Mariam Yusuf,Clothing,Blender,6,30497.78,20683.32,Card,Kano
+TX1066,2025-03-07,Tunde Bello,Groceries,Phone Charger,9,43453.08,92542.58,Card,Kano
+TX1067,2025-03-08,Zainab Musa,Electronics,Notebook,11,30353.8,15169.27,Cash,Kano
+TX1068,2025-03-09,Mariam Yusuf,Groceries,Shirt,4,20922.29,109131.63,Transfer,Kano
+TX1069,2025-03-10,Ada Okafor,Groceries,Notebook,3,19022.11,13589.49,Card,Kano
+TX1070,2025-03-11,Mariam Yusuf,Home,Phone Charger,11,21581.16,140455.03,Cash,Kano
+TX1071,2025-03-12,David James,Home,Rice,7,32770.59,21473.78,Cash,Lagos
+TX1072,2025-03-13,Tunde Bello,Groceries,Shirt,4,43440.79,143873.16,Card,Enugu
+TX1073,2025-03-14,Mariam Yusuf,Clothing,Rice,7,22967.9,120331.74,Transfer,Abuja
+TX1074,2025-03-15,Ada Okafor,Clothing,Rice,6,12768.06,89458.62,Transfer,Lagos
+TX1075,2025-03-16,David James,Clothing,Blender,10,12214.79,117610.99,Card,Enugu
+TX1076,2025-03-17,Mariam Yusuf,Home,Phone Charger,3,37427.71,119472.11,Cash,Kano
+TX1077,2025-03-18,Tunde Bello,Clothing,Notebook,11,40920.15,141958.03,Transfer,Lagos
+TX1078,2025-03-19,Tunde Bello,Electronics,Phone Charger,11,5711.26,38754.12,Card,Lagos
+TX1079,2025-03-20,Chika Obi,Clothing,Rice,2,3794.66,88921.31,Cash,Lagos
+TX1080,2025-03-21,David James,Electronics,Blender,2,29924.47,15162.33,Card,Abuja
+TX1081,2025-03-22,Zainab Musa,Electronics,Notebook,6,7735.58,92808.69,Cash,Lagos
+TX1082,2025-03-23,Mariam Yusuf,Electronics,Rice,1,41320.88,26522.4,Cash,Kano
+TX1083,2025-03-24,Ada Okafor,Home,Rice,4,15861.57,85177.64,Card,Kano
+TX1084,2025-03-25,David James,Groceries,Headphones,5,7621.66,86292.15,Transfer,Enugu
+TX1085,2025-03-26,Chika Obi,Groceries,Headphones,11,46088.04,70431.79,Transfer,Kano
+TX1086,2025-03-27,David James,Clothing,Blender,11,8693.82,78872.13,Transfer,Kano
+TX1087,2025-03-28,Ada Okafor,Groceries,Shirt,2,14593.64,114824.59,Card,Kano
+TX1088,2025-03-29,Tunde Bello,Electronics,Shirt,10,8103.86,120087.46,Cash,Lagos
+TX1089,2025-03-30,David James,Home,Blender,2,6216.76,74330.83,Card,Lagos
+TX1090,2025-03-31,David James,Groceries,Blender,9,1546.83,90339.42,Transfer,Kano
+TX1002,2025-01-02,David James,Home,Phone Charger,1,44725.61,27021.58,Transfer,Enugu
+TX1005,2025-01-05,Mariam Yusuf,Home,Shirt,5,38714.62,102426.46,Transfer,Enugu
+TX1010,2025-01-10,Ada Okafor, CLOTHING ,Rice,1,13491.8,127818.61,Card,Enugu
