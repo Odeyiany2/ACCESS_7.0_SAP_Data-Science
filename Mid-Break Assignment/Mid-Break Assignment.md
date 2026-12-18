@@ -88,6 +88,8 @@ Submit a link to the assignment in your GitHub repository containing:
 2. **Part B:** Your completed data analysis and machine learning notebook.
 3. **README.md:** A brief description of the assignment and the contents of your repository.
 
+SUBMIT THE LINK TO YOUR ASSIGNMENT HERE - https://forms.gle/zCtAyHoVLvfkzXGw7
+
 Ensure that your notebooks contain your code, relevant outputs and brief explanations.
 /
 
