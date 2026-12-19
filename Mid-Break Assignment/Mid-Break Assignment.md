@@ -33,7 +33,17 @@ Using Python:
 
 **Dataset: Palmer Penguins**
 
-**Dataset source:** https://allisonhorst.github.io/palmerpenguins/
+**Dataset source:** Load the dataset this way in your notebook
+
+```
+import pandas as pd
+
+url = "https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins.csv"
+
+df = pd.read_csv(url)
+
+df.head()
+```
 
 ### Problem Statement
 
